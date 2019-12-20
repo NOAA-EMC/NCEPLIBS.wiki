@@ -6,7 +6,45 @@ NCEPLIBS contains the libraries and dependencies required to build the UFS weath
 
 # Requirements
 
-Building NCEPLIBS requires a Fortran compiler, a C compiler, MPI, and CMake.
+Building NCEPLIBS requires a Fortran compiler, a C compiler, MPI, and CMake. Existing installations of the libraries provided by this package that are marked as optional below can be used.
+
+# Contents
+
+The NCEPLIBS umbrella build contains the following libraries:
+
+**Thirdparty libraries, optional**
+```
+curl
+hdf5
+jasper
+libpng
+netcdf
+netcdf-fortran
+zlib
+esmf
+```
+**NCEP libraries**
+```
+NCEPLIBS-bacio
+NCEPLIBS-bufr
+NCEPLIBS-crtm
+NCEPLIBS-g2
+NCEPLIBS-g2tmpl
+NCEPLIBS-gfsio
+NCEPLIBS-grib_util
+NCEPLIBS-ip
+NCEPLIBS-landsfcutil
+NCEPLIBS-nemsio
+NCEPLIBS-nemsiogfs
+NCEPLIBS-post
+NCEPLIBS-prod_util
+NCEPLIBS-sfcio
+NCEPLIBS-sigio
+NCEPLIBS-sp
+NCEPLIBS-w3emc
+NCEPLIBS-w3nco
+UFS_UTILS (chgres_cube)
+```
 
 # Getting the Code
 
