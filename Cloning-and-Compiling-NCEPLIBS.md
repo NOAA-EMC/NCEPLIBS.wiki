@@ -51,7 +51,7 @@ UFS_UTILS (chgres_cube)
 
 First, clone the repository:
 
-`git clone git@github.com:NOAA-EMC/NCEPLIBS.git`
+`git clone https://github.com/NOAA-EMC/NCEPLIBS`
 
 Then, switch to the release branch:
 
@@ -80,7 +80,7 @@ The default install location is `build/install`, but it can be modified by addin
 
 `-DCMAKE_INSTALL_PREFIX=<path>` when running CMake
 
-If building ESMF the MPI type must be specified by adding `-DMPITYPE=<mpt,intel,openmpi,etc>`
+If building ESMF the MPI type must be specified by adding `-DMPITYPE=<mpt,intelmpi,openmpi,etc>`
 
 Then, finally run:
 
