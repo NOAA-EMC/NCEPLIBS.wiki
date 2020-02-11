@@ -30,13 +30,13 @@ CMake uses an out-of-source build, so create a directory for the build:
 
 `cd build`
 
-Then, run CMake from inside your build directory and pass it the location of the NCEPLIBS-external libraries install directory (if using).
+Then, run CMake from inside your build directory and pass it the location of the NCEPLIBS-external install directory (if using).
 
 `cmake .. -DEXTERNAL_LIBS_DIR=<path-to-external-libs-install>`
 
-If using all external libraries are already present the `-DEXTERNAL_LIBS_DIR` can be omitted.
+If using all external libraries are already present on the system or you want to use your own  the `-DEXTERNAL_LIBS_DIR` can be omitted.
  
-The default install location is `build/install`, but it can be modified by adding:
+The default install location is `<build_dir>/install`, but it can be modified by adding:
 
 `-DCMAKE_INSTALL_PREFIX=<path>` when running CMake
 
@@ -47,7 +47,13 @@ make -j<x>
 make install
 ```
 
-If all goes well this will build NCEPLIBS and place the build products in the install directory. 
+This will make and install all the NCEPLIBS and place them into the install directory.
 
-NCEPLIBS produces a shell script that can be sourced to setup your environment to build the UFS Weather Model. Located in `<prefix>/install/bin` is `setenv_nceplibs.sh` and `setenv_nceplibs.csh`. This will set the required environment variables such as the location of NetCDF and the various NCEP libraries.
+
+## Setting your Environment to build the UFS Weather Model 
+
+NCEPLIBS produces a shell script that can be sourced to setup your environment to build the UFS Weather Model. Located in `<install>/bin` are `setenv_nceplibs.sh` and `setenv_nceplibs.csh`. Sourcing them will set environment variables that tell the model where to find various libraries such as NCEPLIBS and NetCDF.
+
+`source <install>/bin/setenv_nceplibs.sh` 
+(or.csh if running C shell)
 
