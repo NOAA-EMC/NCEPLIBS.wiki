@@ -1,6 +1,9 @@
 **[[Home]]**
 
-**[[Cloning and Compiling NCEPLIBS]]**
+**[[Getting Started]]**
+&nbsp;&nbsp;&nbsp;&nbsp;[[1. Prerequisites|Getting-Started#1-download-the-model-source-code]]<br>
+&nbsp;&nbsp;&nbsp;&nbsp;[[2. Get the Code|Getting Started#2-compile-the-model]]<br>
+&nbsp;&nbsp;&nbsp;&nbsp;[[3. Build|Getting Started#3-download-a-test-case]]<br>
 
 ---
 **Wiki Links**
