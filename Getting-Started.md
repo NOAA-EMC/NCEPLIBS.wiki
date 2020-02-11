@@ -1,4 +1,11 @@
-## Getting the Code
+## Prerequisites
+
+Building NCEPLIBS requires a Fortran compiler, a C compiler, MPI, and CMake. Existing installations of the libraries provided by this package that are marked as optional below can be used.
+
+CMake is generally pretty good at figuring out which compilers to use, but they can also be set manually by setting the
+`FC`, `CC`, and `CXX` environment variables to point to the desired Fortran, C, and C++ compilers.
+
+## Get the Code
 
 First, clone the repository:
 
@@ -15,7 +22,7 @@ Since this project uses submodules they must be initialized by running:
 `git submodule update --init --recursive`
 
 
-## Building
+## Build
 
 CMake uses an out-of-source build, so create a directory for the build:
 
