@@ -1,9 +1,9 @@
 **[[Home]]**
 
-**[[Getting Started]]**<br>
-&nbsp;&nbsp;&nbsp;&nbsp;[[1. Required Software|Getting-Started#1-download-the-model-source-code]]<br>
-&nbsp;&nbsp;&nbsp;&nbsp;[[2. Get the Code|Getting Started#2-compile-the-model]]<br>
-&nbsp;&nbsp;&nbsp;&nbsp;[[3. Build|Getting Started#3-download-a-test-case]]<br>
+**[[Building NCEPLIBS]]**<br>
+&nbsp;&nbsp;&nbsp;&nbsp;[[1. Required Software|Building NCEPLIBS#1-download-the-model-source-code]]<br>
+&nbsp;&nbsp;&nbsp;&nbsp;[[2. Get the Code|Building NCEPLIBS#2-compile-the-model]]<br>
+&nbsp;&nbsp;&nbsp;&nbsp;[[3. Build the Libraries|Building NCEPLIBS#3-download-a-test-case]]<br>
 
 ---
 **Wiki Links**
