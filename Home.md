@@ -16,7 +16,7 @@ There are two categories of libraries that are needed:
 
 ## Pre-configured and Supported Platforms
 
-Pre-configured platforms are those where NCEPLIBS and NCEPLIBS-external are both already installed. Currently, these platforms are Cheyenne, Stampede2, Hera, and WCOSS. TODO: THIS LIST SHOULD BE IN ONE PLACE. 
+Pre-configured platforms are those where NCEPLIBS and NCEPLIBS-external are both already installed. Currently, these platforms are Cheyenne, Stampede2, Hera, and WCOSS. TODO: THIS LIST SHOULD BE IN ONLY ONE PLACE. 
 
 Supported platforms are those where NCEPLIBS and NCEPLIBS-external are expected to work. These are macOS and Linux using the open-source GNU compilers (or a combination of the LLVM clang and GNU gfortran compiler for macOS), and the Intel compilers. 
 
