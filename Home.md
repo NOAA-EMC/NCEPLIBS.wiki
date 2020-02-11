@@ -18,7 +18,7 @@ There are two categories of libraries that are needed:
 
 Pre-configured platforms are those where NCEPLIBS and NCEPLIBS-external are both already installed. 
 
-Supported platforms are those where NCEPLIBS and NCEPLIBS-external are expected to work. 
+Supported platforms are those where NCEPLIBS and NCEPLIBS-external are expected to install successfully. 
 
 [The current listing of pre-configured and supported platforms is here](https://github.com/ufs-community/ufs/wiki/Pre-Configured-and-Supported-Platforms).
 
