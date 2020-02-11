@@ -16,7 +16,7 @@ The documentation for NCEPLIBS is on this wiki - there is not currently a User's
 
 The NCEPLIBS umbrella build contains the following libraries:
 
-**Third-party libraries - optional since NCEPLIBS can be configured to point to existing builds**
+**Third-party libraries**
 ```
 curl
 hdf5
