@@ -3,7 +3,7 @@
 ## Introduction
 
 NCEPLIBS contains the libraries required to build the UFS Weather Model. There are two categories of libraries that are needed:
-1. Bundled or NCEP libraries. These are libraries associated with the UFS Weather Model. Most have a NCEPLIBS prefix, e.g. NCEPLIBS-bacio. UFS-UTILS is also included in this category.
+1. Bundled or NCEP libraries. These are libraries associated with the UFS Weather Model. Most have a NCEPLIBS prefix in the repository, e.g. NCEPLIBS-bacio. UFS-UTILS is also included in this category.
 2. External libraries. These are libraries that were developed external to the UFS Weather Model. They are more general software packages that are also used by other models. Building these is optional, and NCEPLIBS can be configured to point to existing builds of these libraries.
 
 This documentation and the library build are work in progress and currently undergoing rapid development. Do not expect any of this to work.
