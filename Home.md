@@ -12,6 +12,11 @@ This documentation and the library build are work in progress and currently unde
 
 The documentation for NCEPLIBS is on this wiki - there is not currently a User's Guide. The wiki for the associated NCEPLIBS-external repository has documentation on building external libraries.
 
+You can also get help through a user support forum set up specifically for the UFS Weather Model.
+
+| Get expert help through the UFS Weather Model Support Forum.<br> (Link coming soon!) | <a href="http://ufscommunity.org"><img width="175" alt="image_2002_wm_support_forum" src="https://user-images.githubusercontent.com/3519281/74002298-0d5feb00-492c-11ea-94c7-389c966c2f64.png"></a> |
+| :--- | :--- |
+
 ## Included Libraries
 
 The NCEPLIBS umbrella build contains the following libraries:
