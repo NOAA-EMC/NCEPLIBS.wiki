@@ -1,17 +1,17 @@
-Welcome to the NCEPLIBS wiki!
+# Welcome to the NCEPLIBS wiki!
 
-# Introduction
+## Introduction
 
 NCEPLIBS contains the libraries and dependencies required to build the UFS weather model. Other than model libraries NCEPLIBS comes with curl, NetCDF, ESMF, HDF5, zlib, libpng, and Jasper. Building these is optional, and NCEPLIBS can be configured to point to existing builds of these libraries.
 
-# Requirements
+## Requirements
 
 Building NCEPLIBS requires a Fortran compiler, a C compiler, MPI, and CMake. Existing installations of the libraries provided by this package that are marked as optional below can be used.
 
 CMake is generally pretty good at figuring out which compilers to use, but they can also be set manually by setting the
 `FC`, `CC`, and `CXX` environment variables to point to the desired Fortran, C, and C++ compilers.
 
-# Contents
+## Included Libraries
 
 The NCEPLIBS umbrella build contains the following libraries:
 
