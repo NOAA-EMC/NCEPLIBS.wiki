@@ -50,7 +50,7 @@ make install
 This will make and install all the NCEPLIBS and place them into the install directory.
 
 
-## Setting your Environment to build the UFS Weather Model 
+## 4. Setting your environment to build the UFS Weather Model 
 
 NCEPLIBS produces a shell script that can be sourced to setup your environment to build the UFS Weather Model. Located in `<install>/bin` are `setenv_nceplibs.sh` and `setenv_nceplibs.csh`. Sourcing them will set environment variables that tell the model where to find various libraries such as NCEPLIBS and NetCDF.
 
