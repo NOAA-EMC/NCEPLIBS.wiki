@@ -1,9 +1,9 @@
 ## 1. Required Software
 
-Building NCEPLIBS requires a Fortran compiler, a C compiler, MPI, and CMake. Existing installations of the libraries provided by this package that are marked as optional below can be used.
+Building NCEPLIBS requires a Fortran compiler, a C compiler, MPI, CMake, NetCDF, ESMF, and Jasper. These external libraries can be obtained as a package [using NCEPLIBS-external](https://github.com/NOAA-EMC/NCEPLIBS-external) Existing installations of the libraries provided by this package that are marked as optional below can be used.
 
-CMake is generally pretty good at figuring out which compilers to use, but they can also be set manually by setting the
-`FC`, `CC`, and `CXX` environment variables to point to the desired Fortran, C, and C++ compilers.
+Setting the compilers:
+`FC`, `CC`, and `CXX` environment variables can be used to point to the desired Fortran, C, and C++ compilers.
 
 ## 2. Get the Code
 
