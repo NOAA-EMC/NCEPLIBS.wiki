@@ -1,4 +1,4 @@
-# Getting the Code
+## Getting the Code
 
 First, clone the repository:
 
@@ -15,7 +15,7 @@ Since this project uses submodules they must be initialized by running:
 `git submodule update --init --recursive`
 
 
-# Building
+## Building
 
 CMake uses an out-of-source build, so create a directory for the build:
 
