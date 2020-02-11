@@ -15,7 +15,7 @@ Then, switch to the release branch:
 
 ` cd NCEPLIBS`
 
-`git checkout ufs_release_v1.0`
+`git checkout release/public-v1`
 
 Since this project uses submodules they must be initialized by running:
 
@@ -30,15 +30,13 @@ CMake uses an out-of-source build, so create a directory for the build:
 
 `cd build`
 
-Then, run CMake from inside your build directory.
+Then, run CMake from inside your build directory and pass it the location of the NCEPLIBS-external libraries install directory (if using).
 
-`cmake ..`
+`cmake .. -DEXTERNAL_LIBS_DIR=<path-to-external-libs-install>`
  
 The default install location is `build/install`, but it can be modified by adding:
 
 `-DCMAKE_INSTALL_PREFIX=<path>` when running CMake
-
-If building ESMF the MPI type must be specified by adding `-DMPITYPE=<mpt,intelmpi,openmpi,etc>`
 
 Then, finally run:
 
