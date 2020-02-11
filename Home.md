@@ -21,38 +21,3 @@ You can also get help through a user support forum set up specifically for issue
 | Get expert help through the Build Dependencies Support Forum.<br>(Link coming soon!) | <a href="http://ufscommunity.org"><img width="185" alt="image_2002_build_support_forum" src="https://user-images.githubusercontent.com/3519281/74211740-7dcd7b80-4c4e-11ea-910f-819024da4756.png"></a> |
 | :--- | :--- |
 
-## Required Libraries
-
-**Third-party libraries**
-```
-curl
-hdf5
-jasper
-libpng
-netcdf
-netcdf-fortran
-zlib
-esmf
-```
-**NCEP libraries**
-```
-NCEPLIBS-bacio
-NCEPLIBS-bufr
-NCEPLIBS-crtm
-NCEPLIBS-g2
-NCEPLIBS-g2tmpl
-NCEPLIBS-gfsio
-NCEPLIBS-grib_util
-NCEPLIBS-ip
-NCEPLIBS-landsfcutil
-NCEPLIBS-nemsio
-NCEPLIBS-nemsiogfs
-NCEPLIBS-post
-NCEPLIBS-prod_util
-NCEPLIBS-sfcio
-NCEPLIBS-sigio
-NCEPLIBS-sp
-NCEPLIBS-w3emc
-NCEPLIBS-w3nco
-UFS_UTILS (chgres_cube)
-```
