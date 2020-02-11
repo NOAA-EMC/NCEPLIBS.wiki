@@ -4,7 +4,7 @@ This wiki includes an overview describing how the software in NCEPLIBS and an as
 
 There is also information on this wiki specific to NCEPLIBS. For that, see [Building NCEPLIBS](https://github.com/NOAA-EMC/NCEPLIBS/wiki/Building-NCEPLIBS) on the navigation bar at right. 
 
-**This repository and wiki is not yet ready for general community use.**
+**This repository and wiki are not yet ready for general community use.**
 
 ## Overview of NCEPLIBS and NCEPLIBS-external ##
 
