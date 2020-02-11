@@ -1,4 +1,4 @@
-## Prerequisites
+## Required Software
 
 Building NCEPLIBS requires a Fortran compiler, a C compiler, MPI, and CMake. Existing installations of the libraries provided by this package that are marked as optional below can be used.
 
