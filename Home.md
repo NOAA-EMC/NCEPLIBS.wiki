@@ -1,14 +1,20 @@
 # Welcome to the NCEPLIBS wiki!
 
-NCEPLIBS contains all the libraries required to build the [UFS Weather Model](https://github.com/ufs-community/ufs-weather-model/wiki). There are two categories of libraries that are needed:
-1. Bundled or NCEP libraries. These are libraries developed for use with the UFS Weather Model. Most have a NCEPLIBS prefix in the repository, e.g. NCEPLIBS-bacio. UFS-UTILS is also included in this category.
-2. External or third-party libraries. These are libraries that were developed external to the UFS Weather Model. They are more general software packages that are also used by other models in the community. Building these is optional, and NCEPLIBS can be configured to point to existing builds of these libraries.
+In addition to documentation specific to NCEPLIBS, this wiki includes overview information about how [NCEPLIBS](https://github.com/NOAA-EMC/NCEPLIBS) and [NCEPLIBS](https://github.com/NOAA-EMC/NCEPLIBS-external) together enable you satisfy the library dependencies for the [UFS Weather Model](https://github.com/ufs-community/ufs-weather-model/wiki).
 
-This documentation and the library build are work in progress and currently undergoing rapid development. Do not expect any of this to work.
+## Overview of NCEPLIBS and NCEPLIBS-external ##
+
+NCEPLIBS and [NCEPLIBS-external](https://github.com/NOAA-EMC/NCEPLIBS-external/wiki) contain all the libraries required to build the [UFS Weather Model](https://github.com/ufs-community/ufs-weather-model/wiki). The repositories also include scripts that will help you build those libraries. 
+
+There are two categories of libraries that are needed:
+1. Bundled libraries (NCEPLIBS). These are libraries developed for use with the UFS Weather Model. Most have a NCEPLIBS prefix in the repository, e.g. NCEPLIBS-bacio. UFS-UTILS is also included in this category.
+2. Third-party libraries (NCEPLIBS-external). These are libraries that were developed external to the UFS Weather Model. They are more general software packages that are also used by other models in the community. Building these is optional, and NCEPLIBS can be configured to point to existing builds of these libraries.
+
+**This documentation and the library build are a work in progress and currently undergoing rapid development. They are expected to contain gaps and errors.**
 
 ## Documentation and User Support
 
-The documentation for NCEPLIBS is on this wiki - there is not currently a User's Guide. The wiki for the associated NCEPLIBS-external repository has documentation on building external libraries.
+The documentation for NCEPLIBS is on this wiki - there is not currently a User's Guide. Documentaiton on building third-party libraries is on the [NCEPLIBS-external wiki](https://github.com/NOAA-EMC/NCEPLIBS-external/wiki).
 
 You can also get help through a user support forum set up specifically for issues related to build dependencies.
 
