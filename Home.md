@@ -10,13 +10,9 @@ For information specific to NCEPLIBS, see [Building NCEPLIBS](https://github.com
 
 **NOTE: The libraries in NCEPLIBS-external must be built _before_ the libraries in NCEPLIBS.**
 
-## Pre-configured and Supported Platforms
+## What Platforms and Compilers are Supported?
 
-Pre-configured platforms are those where NCEPLIBS and NCEPLIBS-external are both already installed. 
-
-Supported platforms are those where NCEPLIBS and NCEPLIBS-external are expected to install successfully. 
-
-[The current listing of pre-configured and supported platforms is here](https://github.com/ufs-community/ufs/wiki/Pre-Configured-and-Supported-Platforms).
+[See this page for a current listing of pre-configured and supported platforms is here](https://github.com/ufs-community/ufs/wiki/Pre-Configured-and-Supported-Platforms).
 
 ## Documentation and User Support
 
