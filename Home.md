@@ -26,8 +26,8 @@ Supported platforms are those where NCEPLIBS and NCEPLIBS-external are expected 
 
 The documentation for NCEPLIBS is on this wiki - there is not currently a User's Guide. Documentation on building third-party libraries is on the [NCEPLIBS-external wiki](https://github.com/NOAA-EMC/NCEPLIBS-external/wiki).
 
-You can also get help through a user support forum set up specifically for issues related to build dependencies.
+You can also get expert help through a user support forum set up specifically for issues related to build dependencies.
 
-| Get expert help through the Build Dependencies Support Forum.<br>(Link coming soon!) | <a href="http://ufscommunity.org"><img width="185" alt="image_2002_build_support_forum" src="https://user-images.githubusercontent.com/3519281/74211740-7dcd7b80-4c4e-11ea-910f-819024da4756.png"></a> |
-| :--- | :--- |
+<a href="https://forums.ufscommunity.org/forum/build-dependencies"><img width="700" alt="image_2002_build_support_forum" src="https://user-images.githubusercontent.com/3519281/74349693-d5183c80-4d71-11ea-9ecf-60baa485eac4.png"></a>
+
 
