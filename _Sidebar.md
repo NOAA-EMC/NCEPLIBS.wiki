@@ -5,7 +5,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;[[2. Get the Code|Building NCEPLIBS#2-compile-the-model]]<br>
 &nbsp;&nbsp;&nbsp;&nbsp;[[3. Build the Libraries|Building NCEPLIBS#3-download-a-test-case]]<br>
 
-**[[Pre-Configured and Supported Platforms|https://github.com/ufs-community/ufs/wiki/Pre-Configured-and-Supported-Platforms]]**
+**[[Supported Platforms and Compilers|https://github.com/ufs-community/ufs/wiki/Supported-Platforms-and-Compilers]]**
 
 ---
 **Wiki Links**
