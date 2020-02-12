@@ -6,7 +6,7 @@ The software in this NCEPLIBS repository and an associated repository, NCEPLIBS-
 
 For an overview of NCEPLIBS and NCEPLIBS-external and how they relate to each other, see the [NCEPLIBS-external wiki](https://github.com/NOAA-EMC/NCEPLIBS-external/wiki).
 
-There is also information on this wiki specific to NCEPLIBS. For that, see [Building NCEPLIBS](https://github.com/NOAA-EMC/NCEPLIBS/wiki/Building-NCEPLIBS) on the navigation bar at right. 
+For information specific to NCEPLIBS, see [Building NCEPLIBS](https://github.com/NOAA-EMC/NCEPLIBS/wiki/Building-NCEPLIBS) on the navigation bar at right. 
 
 **NOTE: The libraries in NCEPLIBS-external must be built _before_ the libraries in NCEPLIBS.**
 
