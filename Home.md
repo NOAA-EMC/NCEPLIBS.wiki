@@ -12,7 +12,7 @@ For information specific to NCEPLIBS, see [Building NCEPLIBS](https://github.com
 
 ## What Platforms and Compilers are Supported?
 
-[See this page for a current listing of pre-configured and supported platforms is here](https://github.com/ufs-community/ufs/wiki/Pre-Configured-and-Supported-Platforms).
+[See this link for an explanation of which platforms and compilers are supported.](https://github.com/ufs-community/ufs/wiki/Pre-Configured-and-Supported-Platforms).
 
 ## Documentation and User Support
 
