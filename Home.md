@@ -16,7 +16,7 @@ For information specific to NCEPLIBS, see [Building NCEPLIBS](https://github.com
 
 ## Documentation and User Support
 
-The documentation for NCEPLIBS is on this wiki - there is not currently a User's Guide. Documentation on building third-party libraries is on the [NCEPLIBS-external wiki](https://github.com/NOAA-EMC/NCEPLIBS-external/wiki).
+The documentation for NCEPLIBS is on this wiki - there is not currently a User's Guide. Documentation on building an additional set of required libraries is on the [NCEPLIBS-external wiki](https://github.com/NOAA-EMC/NCEPLIBS-external/wiki).
 
 You can also get expert help through a user support forum set up specifically for issues related to build dependencies.
 
