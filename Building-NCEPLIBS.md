@@ -2,8 +2,7 @@
 
 Building NCEPLIBS requires a Fortran compiler, a C compiler, MPI, a modern CMake, NetCDF, ESMF, and Jasper. These external libraries can be obtained externally or [using NCEPLIBS-external](https://github.com/NOAA-EMC/NCEPLIBS-external) which conveniently packages all the required third-party libraries into a single build. 
 
-Setting the compilers:
-`FC`, `CC`, and `CXX` environment variables can be used to point to the desired Fortran, C, and C++ compilers.
+The instructions on the [NCEPLIBS-external Wiki](https://github.com/NOAA-EMC/NCEPLIBS-external/Wiki) describe in detail the requirements and provide setup instructions for supported platforms. It is also possible to skip installing certain components and set the appropriate environment variables so that the NCEPLIBS build system finds them. This is also discussed in detail on the NCEPLIBS-external Wiki.
 
 ## 2. Get the Code
 
@@ -30,12 +29,14 @@ CMake uses an out-of-source build, so create a directory for the build:
 
 `cd build`
 
+Set the compilers, if needed, to match those being used for compiling NCEPLIBS-external and the UFS applications later: `FC`, `CC`, and `CXX` environment variables can be used to point to the desired Fortran, C, and C++ compilers.
+
 Then, run CMake from inside your build directory and pass it the location of the NCEPLIBS-external install directory (if using).
 
 `cmake .. -DEXTERNAL_LIBS_DIR=<path-to-external-libs-install>`
 
-If using all external libraries are already present on the system or you want to use your own  the `-DEXTERNAL_LIBS_DIR` can be omitted.
- 
+For libraries that are installed by NCEPLIBS-external, no additional settings are required for building the NCEPLIBS other than the `-DEXTERNAL_LIBS_DIR ` flag. For libraries that were installed separately from NCEPLIBS-external, it may be necessary to set the appropriate environment variables so that `cmake` is able to find them. Please refer to the [NCEPLIBS-external Wiki](https://github.com/NOAA-EMC/NCEPLIBS-external/Wiki) for details.
+
 The default install location is `<build_dir>/install`, but it can be modified by adding:
 
 `-DCMAKE_INSTALL_PREFIX=<path>` when running CMake
@@ -55,5 +56,5 @@ This will make and install all the NCEPLIBS and place them into the install dire
 NCEPLIBS produces a shell script that can be sourced to setup your environment to build the UFS Weather Model. Located in `<install>/bin` are `setenv_nceplibs.sh` and `setenv_nceplibs.csh`. Sourcing them will set environment variables that tell the model where to find various libraries such as NCEPLIBS and NetCDF.
 
 `source <install>/bin/setenv_nceplibs.sh` 
-(or.csh if running C shell)
+(or csh if running C shell)
 
