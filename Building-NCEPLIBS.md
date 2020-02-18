@@ -35,11 +35,17 @@ Then, run CMake from inside your build directory and pass it the location of the
 
 `cmake .. -DEXTERNAL_LIBS_DIR=<path-to-external-libs-install>`
 
-For libraries that are installed by NCEPLIBS-external, no additional settings are required for building the NCEPLIBS other than the `-DEXTERNAL_LIBS_DIR ` flag. For libraries that were installed separately from NCEPLIBS-external, it may be necessary to set the appropriate environment variables so that `cmake` is able to find them. Please refer to the [NCEPLIBS-external Wiki](https://github.com/NOAA-EMC/NCEPLIBS-external/Wiki) for details.
+For libraries that are installed by NCEPLIBS-external, no additional settings are required for building the NCEPLIBS other than the `-DEXTERNAL_LIBS_DIR ` flag (but see the note on static builds below). For libraries that were installed separately from NCEPLIBS-external, it may be necessary to set the appropriate environment variables so that `cmake` is able to find them. Please refer to the [NCEPLIBS-external Wiki](https://github.com/NOAA-EMC/NCEPLIBS-external/Wiki) for details.
 
 The default install location is `<build_dir>/install`, but it can be modified by adding:
 
 `-DCMAKE_INSTALL_PREFIX=<path>` when running CMake
+
+When static linking is the default option on a given system (e.g. Cray), add
+```
+-DSTATIC_IS_DEFAULT=ON
+```
+to the `cmake` call.
 
 Then, finally run:
 
