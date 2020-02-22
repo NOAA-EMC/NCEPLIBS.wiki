@@ -1,10 +1,5 @@
 **[[Home]]**
 
-**[[Building NCEPLIBS]]**<br>
-&nbsp;&nbsp;&nbsp;&nbsp;[[1. Required Software|Building NCEPLIBS#1-download-the-model-source-code]]<br>
-&nbsp;&nbsp;&nbsp;&nbsp;[[2. Get the Code|Building NCEPLIBS#2-compile-the-model]]<br>
-&nbsp;&nbsp;&nbsp;&nbsp;[[3. Build the Libraries|Building NCEPLIBS#3-download-a-test-case]]<br>
-
 **[[Supported Platforms and Compilers|https://github.com/ufs-community/ufs/wiki/Supported-Platforms-and-Compilers]]**
 
 ---
