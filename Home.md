@@ -6,7 +6,7 @@ The software in this NCEPLIBS repository and an associated repository, [NCEPLIBS
 
 ## Documentation and User Support
 
-[See this link for an explanation of which platforms and compilers are supported](https://github.com/ufs-community/ufs/wiki/Supported-Platforms-and-Compilers). This will help to determine if you need to build NCEPLIBS and NCEPLIBS-external, or are working on a system that is already pre-configured so that you can just access existing installations.
+[See this link for an explanation of which platforms and compilers are supported](https://github.com/ufs-community/ufs/wiki/Supported-Platforms-and-Compilers). This will help to determine if you need to build NCEPLIBS and NCEPLIBS-external, or are working on a system that is already pre-configured. On pre-configured platforms, the libraries are already available.
 
 See the [NCEPLIBS-external wiki](https://github.com/NOAA-EMC/NCEPLIBS-external/wiki) for a overview of what NCEPLIBS-external and NCEPLIBS contain, how they relate to each other, and how to build them. The wiki will point you to a set of platform- and compiler-specific READMEs in the NCEPLIBS-external repository doc/ directory. Those READMEs have instructions for building NCEPLIBS-external, NCEPLIBS, _and_ the UFS Weather Model. That may be all the documentation you need to build NCEPLIBS.
 
