@@ -1,7 +1,4 @@
-**[[Home]]**
-
-**[[Supported Platforms and Compilers|https://github.com/ufs-community/ufs/wiki/Supported-Platforms-and-Compilers]]**
-
+**[[NCEPLIBS home]]**
 ---
 **Wiki Links**
 * [[UFS|https://github.com/ufs-community/ufs/wiki]]
@@ -14,7 +11,3 @@ _Models_
 * [[UFS Weather Model|https://github.com/ufs-community/ufs-weather-model/wiki]]
 * [[UFS Subseasonal to Seasonal Model|https://github.com/ufs-community/ufs-s2s-model/wiki]]
 * [[UFS Hurricane Analysis and Forecast System Model|https://github.com/ufs-community/ufs-hafs-model/wiki]]
-
-_Utilities_
-* [[NCEPLIBS|https://github.com/NOAA-EMC/NCEPLIBS/wiki]] - builds bundled library dependencies
-* [[NCEPLIBS-external|https://github.com/NOAA-EMC/NCEPLIBS-external/wiki]] - builds external library dependencies
