@@ -11,7 +11,7 @@ The NCEPLIBS team maintains several custom GitHub actions to support many NCEPLI
 | [ci-check-spack-recipe](https://github.com/NOAA-EMC/ci-check-spack-recipe) | Checks modified Spack recipes against CMakeLists.txt |
 | [ci-build-nceplibs](https://github.com/NOAA-EMC/ci-build-nceplibs) | Checks out and builds various NCEPLIBS codes |
 | [ci-build-cmake-code](https://github.com/NOAA-EMC/ci-build-cmake-code) | Checks out and builds GitHub-hosted CMake projects (i.e., individual NCEPLIBS codes) |
-| [ci-llm-code-review](https://github.com/NOAA-EMC/ci-llm-code-review) | Experimental action for LLM-generated code reviews |
 | [ci-cdash](https://github.com/NOAA-EMC/ci-cdash) | Generates and uploads CDash dashboards |
+| [ci-llm-code-review](https://github.com/NOAA-EMC/ci-llm-code-review) | Experimental action for LLM-generated code reviews |
 
 The ci-test-spack-package action optionally uses cached binary packages generated in a CI workflow under the [ci-common-build-cache](https://github.com/NOAA-EMC/ci-common-build-cache) repository.
