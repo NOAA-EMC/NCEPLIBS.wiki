@@ -6,7 +6,7 @@ The NCEPLIBS team maintains several custom GitHub actions to support many NCEPLI
 
 | Action | Description |
 | ------ | ----------- |
-| [ci-install-intel-toolkit](https://github.com/NOAA-EMC/ci-install-intel-toolkit) | Installs Intel Classic & oneAPI compilers in GHA workflows |
+| [ci-install-intel-toolkit](https://github.com/NOAA-EMC/ci-install-intel-toolkit) | Installs Intel Classic & oneAPI compilers, MPI, & MKL |
 | [ci-test-spack-package](https://github.com/NOAA-EMC/ci-test-spack-package) | Builds and tests packages through Spack |
 | [ci-check-spack-recipe](https://github.com/NOAA-EMC/ci-check-spack-recipe) | Checks modified Spack recipes against CMakeLists.txt |
 | [ci-build-nceplibs](https://github.com/NOAA-EMC/ci-build-nceplibs) | Checks out and builds various NCEPLIBS codes |
