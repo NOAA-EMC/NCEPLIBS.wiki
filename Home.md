@@ -3,4 +3,4 @@ This wiki provides general information on NCEPLIBS, including code best practice
 
 For reporting bugs and requesting features, please file an issue in the appropriate NCEPLIBS code repository. Please do not file issues in this repository unless they apply to most or all actively maintained NCEPLIBS repositories (such as widespread issues with CI or CMake configurations).
 
-
+The list of links in the wiki sidebar contains an incomplete list of NOAA applications that use NCEPLIBS.
