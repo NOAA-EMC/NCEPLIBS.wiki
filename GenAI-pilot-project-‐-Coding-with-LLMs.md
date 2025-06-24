@@ -17,11 +17,11 @@ This page contains examples of applying LLMs toward various aspects of code deve
 
 Given the proficiency of many established LLMs at working with code, our team has also explored the use of LLMs to assess code modifications and supplement human code reviews (i.e., for GitHub pull requests).
 
-## Web interfaces
+## Via web interfaces
 
 This approach does not lend itself to comprehensive, systematic automated code reviews, but may nonetheless be sufficient for targeted reviews providing suggestions or bug detection for modest pieces of code.
 
-## APIs (continuous integration)
+## Via APIs (continuous integration)
 
 There are several providers of free APIs, each of which has usage limits. As a proof of concept for integrating these with our GitHub Actions-based continuous integration pipelines, we have created the [NOAA-EMC/ci-llm-code-review](https://github.com/NOAA-EMC/ci-llm-code-review) custom GitHub action. This action can be run manually or automatically for a pull request.
 
@@ -33,6 +33,6 @@ Out of the available free providers, Google Gemini's rate limits are the most ge
 
 Apart from the challenge of finding free tools with reasonable rate limits, the other main challenge is in developing queries that consistently yield accurate, usable code reviews. Our initial testing produced code reviews that were highly inconsistent in their scope, depth, and accuracy. Whether generating one-off reviews or automated ones, we find it useful to provide explicit instructions as to the scope and depth, and even saying "be thorough and accurate" does not hurt.
 
-## Code editors/plugins
+## Via code editors/plugins
 
 We have not extensively explored tools integrating LLMs into code editors (VisualStudio plugins, etc.). From preliminary testing, tools such as Windsurf and GitHub Copilot appear to be reasonably adept at understanding code in context, including explaining and reviewing code. Note that free tools of this sort are even more sparse than free LLM APIs.
