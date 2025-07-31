@@ -1,4 +1,4 @@
-All NCEPLIBS codes are available through Spack, which is generally the preferred means of installing them. Most are available on RDHPCS platforms (Ursa, Hercules, Orion, etc.) through [spack-stack](https://github.com/JCSDA/spack-stack).
+All NCEPLIBS codes are available through the [Spack](https://spack.io) package manager, which is generally the preferred means of installing them. Most are available on RDHPCS platforms (Ursa, Hercules, Orion, etc.) through [spack-stack](https://github.com/JCSDA/spack-stack).
 
 We therefore maintain three copies of each package's Spack recipe:
 * one in the authoritative [Spack package repository](https://github.com/spack/spack-packages/);
