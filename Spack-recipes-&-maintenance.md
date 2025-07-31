@@ -29,9 +29,9 @@ git push # then submit PR to spack/spack-packages repo
 ```console
 # Update JCSDA repo
 git clone git@github.com:MyUser-NOAA/spack
-cd spack-packages
+cd spack
 git switch -c w3emc_updates_july25-jcsda
-# modify repos/spack_repo/builtin/packages/w3emc/package.py
-git commit -m "w3emc: fix variant logic" repos/spack_repo/builtin/packages/w3emc/package.py
+# modify var/spack/repos/builtin/packages/w3emc/package.py
+git commit -m "w3emc: fix variant logic" var/spack/repos/builtin/packages/w3emc/package.py
 git push # then submit PR to JCSDA/spack repo
 ```
