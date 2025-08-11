@@ -4,4 +4,4 @@
 4. Edit release notes.
 5. Do release on GitHub.
 6. Draft next version release notes and start next version project (Board, "NCEPLIBS-w3emc-2.13.0").
-7. Update [Spack package](https://github.com/spack/spack-packages/) with new release.
+7. Update [Spack package](https://github.com/spack/spack-packages/) with new release (also see [Spack recipes & maintenance](https://github.com/NOAA-EMC/NCEPLIBS/wiki/Spack-recipes-&-maintenance)).
