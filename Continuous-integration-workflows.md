@@ -1,8 +1,8 @@
 # Overview: Continuous integration in NCEPLIBS
 NCEPLIBS repositories have continuous integration workflows for building and testing code modifications via GitHub Actions (GHA).
 
-## Custom GitHub actions
-The NCEPLIBS team maintains several custom GitHub actions to support many NCEPLIBS CI workflows (and may be of some use to other NOAA/NWS developers). See each action's repository for documentation, including usage examples.
+## Custom GitHub actions & reusable workflows
+The NCEPLIBS team maintains several custom GitHub actions and reusable workflows to support many NCEPLIBS CI workflows (and may be of some use to other NOAA/NWS developers). See each action's repository for documentation, including usage examples.
 
 | Action | Description |
 | ------ | ----------- |
@@ -13,6 +13,6 @@ The NCEPLIBS team maintains several custom GitHub actions to support many NCEPLI
 | [ci-build-cmake-code](https://github.com/NOAA-EMC/ci-build-cmake-code) | Checks out and builds GitHub-hosted CMake projects (i.e., individual NCEPLIBS codes) |
 | [ci-cdash](https://github.com/NOAA-EMC/ci-cdash) | Generates and uploads CDash dashboards |
 | [ci-llm-code-review](https://github.com/NOAA-EMC/ci-llm-code-review) | Experimental action for LLM-generated code reviews |
-| [ci-validate-pr](https://github.com/NOAA-EMC/ci-validate-pr) | Workflows for PR validation (LLM usage notices, contributor req's) |
+| [ci-validate-pr](https://github.com/NOAA-EMC/ci-validate-pr) | Reusable workflows for PR validation (LLM usage notices, contributor req's) |
 
 The ci-test-spack-package action optionally uses cached binary packages generated in a CI workflow under the [ci-common-build-cache](https://github.com/NOAA-EMC/ci-common-build-cache) repository.
