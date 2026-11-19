@@ -13,6 +13,6 @@ The NCEPLIBS team maintains several custom GitHub actions to support many NCEPLI
 | [ci-build-cmake-code](https://github.com/NOAA-EMC/ci-build-cmake-code) | Checks out and builds GitHub-hosted CMake projects (i.e., individual NCEPLIBS codes) |
 | [ci-cdash](https://github.com/NOAA-EMC/ci-cdash) | Generates and uploads CDash dashboards |
 | [ci-llm-code-review](https://github.com/NOAA-EMC/ci-llm-code-review) | Experimental action for LLM-generated code reviews |
-| [c-validate-pr](https://github.com/NOAA-EMC/ci-validate-pr) | Workflows for PR validation (LLM usage notices, contributor req's) |
+| [ci-validate-pr](https://github.com/NOAA-EMC/ci-validate-pr) | Workflows for PR validation (LLM usage notices, contributor req's) |
 
 The ci-test-spack-package action optionally uses cached binary packages generated in a CI workflow under the [ci-common-build-cache](https://github.com/NOAA-EMC/ci-common-build-cache) repository.
