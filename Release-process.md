@@ -17,4 +17,4 @@ For repositories using the GHA-based `docs.yml` workflow:
 - Pushes to `develop` publish `/latest/`, overwriting each time.
 - Pull requests build documentation but do not publish it.
 - A published release builds documentation from its tag and saves it under `/<tag>/`. Existing version directories are preserved.
-- If a release build fails, rerun its **docs** workflow. Existing release directories are not rebuilt automatically; repair them manually on `gh-pages` if necessary, then run the **docs** workflow manually to deploy the corrected site.
+- If a release build fails, rerun its **docs** workflow. If that does not work, then the release must be manually built added to the `gh-pages` branch. Then re-run the workflow manually (`workflow_dispatch`) to incorporate the updated release docs.
