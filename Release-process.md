@@ -1,7 +1,20 @@
-1. Update issues/projects.
-2. Update VERSION file.
-3. Build docs and put them on gh-pages branch (gh-pages branches don't need PRs, just push directly).
-4. Edit release notes.
-5. Do release on GitHub.
-6. Draft next version release notes and start next version project (Board, "NCEPLIBS-w3emc-2.13.0").
-7. Update [Spack package](https://github.com/spack/spack-packages/) with new release (also see [Spack recipes & maintenance](https://github.com/NOAA-EMC/NCEPLIBS/wiki/Spack-recipes-&-maintenance)).
+# Release process
+
+1. Update issues and projects.
+2. Update the `VERSION` file and ensure the change is included in the release tag.
+3. Prepare the documentation:
+   - **Repositories with GHA-based `docs.yml` workflow:** Ensure all documentation changes are included in the release tag. The workflow publishes the versioned documentation when the release is published.
+   - **Other repositories:** Build the documentation and push it directly to the `gh-pages` branch.
+4. Edit the release notes.
+5. Publish the release on GitHub. For repositories with the documentation workflow, check the **docs** workflow and verify the versioned documentation.
+6. Draft the next version’s release notes and start its project board (for example, `NCEPLIBS-w3emc-2.13.0`).
+7. Update the [Spack package](https://github.com/spack/spack-packages/) with the new release. See [Spack recipes & maintenance](https://github.com/NOAA-EMC/NCEPLIBS/wiki/Spack-recipes-&-maintenance).
+
+## Documentation workflow
+
+For repositories using the GHA-based `docs.yml` workflow:
+- Configure **Settings → Pages → Source** as **GitHub Actions**. The `gh-pages` branch must exist and be writable by the workflow; a PAT is not normally needed.
+- Pushes to `develop` publish `/latest/`, overwriting each time.
+- Pull requests build documentation but do not publish it.
+- A published release builds documentation from its tag and saves it under `/<tag>/`. Existing version directories are preserved.
+- If a release build fails, rerun its **docs** workflow. Existing release directories are not rebuilt automatically; repair them manually on `gh-pages` if necessary, then run the **docs** workflow manually to deploy the corrected site.
