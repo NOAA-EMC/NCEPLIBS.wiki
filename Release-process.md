@@ -1,5 +1,3 @@
-# Release process
-
 1. Update issues and projects.
 2. Update the `VERSION` file and ensure the change is included in the release tag.
 3. Prepare the documentation:
@@ -10,7 +8,7 @@
 6. Draft the next version’s release notes and start its project board (for example, `NCEPLIBS-w3emc-2.13.0`).
 7. Update the [Spack package](https://github.com/spack/spack-packages/) with the new release. See [Spack recipes & maintenance](https://github.com/NOAA-EMC/NCEPLIBS/wiki/Spack-recipes-&-maintenance).
 
-## Documentation workflow
+# Documentation workflow
 
 For repositories using the GHA-based `docs.yml` workflow:
 - Configure **Settings → Pages → Source** as **GitHub Actions**. The `gh-pages` branch must exist and be writable by the workflow; a PAT is not normally needed.
